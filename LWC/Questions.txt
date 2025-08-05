@@ -1,0 +1,70 @@
+1. Basic & Conceptual Questions
+   What is LWC? How is it different from Aura Components?
+   What is the component lifecycle in LWC?
+   What is the use of @api, @track, and @wire decorators?
+   Explain reactive properties in LWC.
+   What is a Lightning Data Service? How is it used?
+   What are the benefits of using LWC over Aura?
+   How do you communicate between components in LWC?
+
+---------------------------------------------------------------------------------------
+2. Component Communication
+   How do you pass data from parent to child component in LWC?
+   How do you emit an event from child to parent?
+   What is the use of CustomEvent?
+   Explain pub-sub model. Where do we use it?
+   What is Lightning Message Service (LMS) and when would you use it?
+
+
+---------------------------------------------------------------------------------------
+3. Data Handling & Apex Integration
+   How do you fetch data using Apex in LWC?
+   What is the difference between imperative and wired Apex calls?
+   What are the advantages of wire over imperative?
+   How do you handle errors in wire/adaptive calls?
+   Can you perform DML operations in LWC?
+----------------------------------------------------------
+4. Practical Implementation
+   Create a component to display a list of Accounts using Apex.
+   Add a search bar that filters the Account list as you type.
+   How would you build a component that shows related Contacts when you select an Account?
+   Implement inline editing in a lightning-datatable.
+
+
+-----------------------------------------------------------------
+5. Performance & Best Practices
+   How do you optimize the performance of an LWC component?
+   Why is it important to use @wire instead of calling Apex directly every time?
+   What is lazy loading in LWC?
+   How do you reduce re-rendering in LWC?
+
+-----------------------------------------------------------------------
+6. Testing & Deployment
+   How do you write Jest test cases for LWC components?
+   What is the role of sfdx CLI in deploying LWC?
+   How do you handle environment-specific configurations?
+
+------------------------------------------------------------------
+7. HTML, CSS, JavaScript Questions
+  What is shadow DOM? How is it used in LWC?
+  How do you apply CSS to a specific LWC only?
+  How does event bubbling work in LWC?
+  Explain the async/await model in JavaScript used with Apex.
+
+----------------------------------------------------------------
+8. Real-world Experience / Project Questions
+Tell me about a complex LWC component you built.
+
+How did you handle component communication in your last project?
+
+What challenges did you face while integrating LWC with Apex or external APIs?
+
+🔹 Bonus: Hands-on or Take-home Task
+Some interviews may ask you to:
+
+Build a small LWC project
+
+Debug an LWC code snippet
+
+Optimize an existing component
+
